@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<listeners>
+<listener class-name="org.common.TestListener"></listener>
+</listeners>
+  <test thread-count="5" name="Test">
+    <classes>
+		<class name="org.testFunctions.Motor_Login"/>
+      <class name="org.testFunctions.Motor_Individual_Reg"/>
+       <class name="org.testFunctions.Motor_Non_Financial_Endorsement" />
+      <class name="org.testFunctions.Motor_Deletion_of_Cover_Endorsement"/>
+      <class name="org.testFunctions.Motor_Addition_of_Cover_Endorsement"/>
+      <!--<class name="org.testFunctions.Motor_Extend_Reduction_of_Policy_Endorsement"/>-->
+      <class name="org.testFunctions.Motor_Premium_SI_Adjustment_Endorsement"/>
+      <class name="org.testFunctions.Motor_OD_to_TF_Conversion_Endorsement"/>
+      <class name="org.testFunctions.Motor_TF_to_TP_Conversion_Endorsement"/>
+      <class name="org.testFunctions.Motor_TP_to_TF_Upgradation_Endorsement"/>
+      <class name="org.testFunctions.Motor_TF_to_OD_Upgradation_Endorsement"/>
+      <class name="org.testFunctions.Motor_OD_to_TP_Conversion_Endorsement"/>
+      <class name="org.testFunctions.Motor_TP_to_OD_Upgradation_Endorsement" />
+      <class name="org.testFunctions.Motor_NCD_Adjustments_Endorsemenets" />
+      <class name="org.testFunctions.Motor_Policy_Cancellation_Endorsement"/>
+      <class name="org.testFunctions.Motor_Policy_Reinstatement_Endorsement"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

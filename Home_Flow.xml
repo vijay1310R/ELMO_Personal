@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<listeners>
+<listener class-name="org.common.TestListener"></listener>
+</listeners>
+  <test thread-count="5" name="Test">
+    <classes>
+	  <class name="org.testFunctions.Application_Login"/>	
+      <class name="org.testFunctions.Home_Care_Reg"/>
+      <class name="org.testFunctions.Home_Non_Financial_Endorsement"/>
+      <class name="org.testFunctions.Home_Inclusion_and_Deletion_of_Risk"/>
+      <class name="org.testFunctions.Home_Premium_SI_Adjustment_Endorsement" />
+      <class name="org.testFunctions.Home_Policy_Cancellation_Endorsement"/>
+      <class name="org.testFunctions.Home_Policy_Re_Instatement_Endorsement"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
